@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "@larksuiteoapi/node-sdk": "^1.64.0",
-    "commander": "^12.1.0",
+    "commander": "^14.0.3",
     "https-proxy-agent": "^9.0.0",
     "qrcode-terminal": "^0.12.0"
   },
